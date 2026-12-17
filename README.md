@@ -1,5 +1,8 @@
 ## webviz-4d
 
+### Deprecation ##
+This application is now deprecated and archived in December 2026
+
 ### Introduction
 
 This repository contains a webviz-subsurface plugin decicated for visualization of 4D attribute maps, which can be used
